@@ -1,0 +1,75 @@
+1. Hello World Program
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World!");
+    }
+}
+2.Program to Add Two Numbers
+public class AddTwoNumbers {
+    public static void main(String[] args) {
+        int a = 10;
+        int b = 20;
+        int sum = a + b;
+        System.out.println("Sum: " + sum);
+    }
+}
+3.Check Even or Odd
+public class EvenOdd {
+    public static void main(String[] args) {
+        int num = 7;
+
+        if (num % 2 == 0) {
+            System.out.println(num + " is Even");
+        } else {
+            System.out.println(num + " is Odd");
+        }
+    }
+}
+4.Find the Largest of Three Numbers
+public class LargestNumber {
+    public static void main(String[] args) {
+        int a = 10, b = 20, c = 15;
+
+        if (a >= b && a >= c)
+            System.out.println("Largest: " + a);
+        else if (b >= a && b >= c)
+            System.out.println("Largest: " + b);
+        else
+            System.out.println("Largest: " + c);
+    }
+}
+
+5. Print Multiplication Table4
+public class MultiplicationTable {
+    public static void main(String[] args) {
+        int num = 5;
+
+        for (int i = 1; i <= 10; i++) {
+            System.out.println(num + " x " + i + " = " + (num * i));
+        }
+    }
+}
+6.Factorial of a Number
+public class Factorial {
+    public static void main(String[] args) {
+        int num = 5;
+        int fact = 1;
+
+        for (int i = 1; i <= num; i++) {
+            fact *= i;
+        }
+
+        System.out.println("Factorial of " + num + " is " + fact);
+    }
+}
+7.Using a Method (Function) to Add Numbers
+public class AddUsingMethod {
+    public static int add(int a, int b) {
+        return a + b;
+    }
+
+    public static void main(String[] args) {
+        int result = add(5, 10);
+        System.out.println("Sum: " + result);
+    }
+}
